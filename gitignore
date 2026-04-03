@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# FAISS index (auto-rebuilt on run)
+faiss_index/
+*.faiss
+*.pkl
+
+# Uploaded PDFs (user data, don't commit)
+uploads/
+data/
+
+# OS
+.DS_Store
+Thumbs.db
